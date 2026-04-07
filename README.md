@@ -105,4 +105,6 @@ Se você está no início também, fica aqui um conselho real:
 
 👉 Não se esconda. Mostre sua evolução.
 
-href = "#DIOCampusExpert #Tecnologia #CarreiraTech #Programação #Protagonismo #MarketingPessoal #MulheresNaTecnologia"
+#Tecnologia #Programação #CarreiraTech #DIOCampusExpert
+
+
